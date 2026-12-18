@@ -52,6 +52,8 @@ Cuando la proporción es entre dos categorías (por ejemplo, aprobado/desaprobad
 
 En los donuts, si una porción es muy chica su etiqueta (`%` + cantidad) sale del gráfico con una línea fina que la conecta a su porción, en vez de quedar apretada adentro — así nunca se superpone con la etiqueta de la porción de al lado, sin importar cuántas porciones chicas haya juntas.
 
+Arriba de la caja de **Referencias** de cada gráfico aparece el año y cuatrimestre de la planilla analizada (por ejemplo, *2.º cuatrimestre 2026*), para que un gráfico se pueda identificar y comparar con el de otro cuatrimestre aunque se lo copie fuera de la notebook (por ejemplo, a unas slides). Se deduce solo del nombre de la planilla de Google Sheets, que sigue el formato `TP/TDA AAAACC` (`TP/TDA 202602` → *2.º cuatrimestre 2026*, `TP/TDA 202501` → *1.er cuatrimestre 2025*): no hay ningún campo para cargarlo a mano. Si el nombre de la planilla no sigue ese formato, los gráficos salen sin período y la notebook avisa con una advertencia.
+
 ## Cómo está organizada la notebook
 
 Debajo del título hay una introducción general (qué hace, cómo correrla, cómo está organizada) y después 3 subtítulos principales:
