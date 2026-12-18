@@ -52,13 +52,13 @@ Cuando la proporción es entre dos categorías (por ejemplo, aprobado/desaprobad
 
 En los donuts, si una porción es muy chica su etiqueta (`%` + cantidad) sale del gráfico con una línea fina que la conecta a su porción, en vez de quedar apretada adentro — así nunca se superpone con la etiqueta de la porción de al lado, sin importar cuántas porciones chicas haya juntas.
 
-Arriba de la caja de **Referencias** de cada gráfico aparece el año y cuatrimestre de la planilla analizada (por ejemplo, *2.º cuatrimestre 2026*), para que un gráfico se pueda identificar y comparar con el de otro cuatrimestre aunque se lo copie fuera de la notebook (por ejemplo, a unas slides). Se deduce solo del título de la planilla (`TP/TDA 202602` → *2.º cuatrimestre 2026*); si el título no sigue ese formato, los gráficos salen sin período y la notebook avisa con una advertencia (ver **PERIODO** en Cómo correr).
+Arriba de la caja de **Referencias** de cada gráfico aparece el año y cuatrimestre de la planilla analizada (por ejemplo, *2.º cuatrimestre 2026*), para que un gráfico se pueda identificar y comparar con el de otro cuatrimestre aunque se lo copie fuera de la notebook (por ejemplo, a unas slides). Se deduce solo del nombre de la planilla de Google Sheets, que sigue el formato `TP/TDA AAAACC` (`TP/TDA 202602` → *2.º cuatrimestre 2026*, `TP/TDA 202501` → *1.er cuatrimestre 2025*): no hay ningún campo para cargarlo a mano. Si el nombre de la planilla no sigue ese formato, los gráficos salen sin período y la notebook avisa con una advertencia.
 
 ## Cómo está organizada la notebook
 
 Debajo del título hay una introducción general (qué hace, cómo correrla, cómo está organizada) y después 3 subtítulos principales:
 
-- **Planilla**: la URL de la planilla de Google Sheets a analizar. Es lo único que hace falta tocar para correr sobre otro cuatrimestre. Tiene además un campo opcional, **PERIODO**, para el año y cuatrimestre que se muestra en los gráficos.
+- **Planilla**: la URL de la planilla de Google Sheets a analizar. Es lo único que hace falta tocar para correr sobre otro cuatrimestre.
 - **Configuración**: todo el armado previo — conexión con Google Sheets, descarga y normalización de los datos. En general no hace falta tocar nada acá.
 - **Estadísticas**: los gráficos y tablas descriptos arriba, agrupados por TP.
 
@@ -78,7 +78,7 @@ La notebook **tiene que correrse en Google Colab**: no es solo la opción recome
    [https://colab.research.google.com/github/matias-ferrero/algo2-stats/blob/main/stats_algo2.ipynb?authuser=1](https://colab.research.google.com/github/matias-ferrero/algo2-stats/blob/main/stats_algo2.ipynb?authuser=1)
 
    También podés ir a [colab.research.google.com](https://colab.research.google.com) → `Archivo > Abrir notebook > GitHub` y buscar `matias-ferrero/algo2-stats`.
-2. En **Planilla**, pegá la URL de la planilla a analizar (o dejá la que ya está, si es la correcta). El campo **PERIODO** se puede dejar vacío: el año y cuatrimestre se deducen del título de la planilla (`TP/TDA 202602` → *2.º cuatrimestre 2026*). Completalo solo si el título no sigue ese formato o si querés mostrar otro texto; acepta el mismo código (`202602`) o un texto libre, que se muestra tal cual.
+2. En **Planilla**, pegá la URL de la planilla a analizar (o dejá la que ya está, si es la correcta).
 3. `Entorno de ejecución > Ejecutar todas` (o corré celda por celda desde arriba hacia abajo).
 4. Al llegar a **Autenticación** van a aparecer dos pop-ups: uno para elegir la cuenta de Google, y otro para autorizar el acceso a Drive/Sheets. Esa cuenta necesita tener acceso de lectura a la planilla; si no, la notebook va a fallar más adelante, al bajar las hojas. Si el login se completa bien no vas a ver ningún mensaje en la consola; si algo falla, sí vas a ver un error explicando qué pasó.
 5. El resto de las celdas corren solas: descargan las hojas, las normalizan, y generan las estadísticas.
