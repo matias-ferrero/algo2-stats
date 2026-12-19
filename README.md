@@ -79,7 +79,7 @@ La notebook **tiene que correrse en Google Colab**: no es solo la opción recome
    [https://colab.research.google.com/github/matias-ferrero/algo2-stats/blob/main/stats_algo2.ipynb?authuser=1](https://colab.research.google.com/github/matias-ferrero/algo2-stats/blob/main/stats_algo2.ipynb?authuser=1)
 
    También podés ir a [colab.research.google.com](https://colab.research.google.com) → `Archivo > Abrir notebook > GitHub` y buscar `matias-ferrero/algo2-stats`.
-2. En **Planilla**, pegá la URL de la planilla a analizar (o dejá la que ya está, si es la correcta).
+2. En **Planilla**, pegá la URL de la planilla a analizar (o dejá la que ya está, si es la correcta). Sirve la URL copiada de cualquier lado: la barra de direcciones de la compu, **Compartir > Copiar vínculo**, o la que se copia desde el celular (aunque traiga `/u/0/` o termine en `/htmlview`). También sirve pegar solo el ID de la planilla (el código largo que va después de `/d/`).
 3. `Entorno de ejecución > Ejecutar todas` (o corré celda por celda desde arriba hacia abajo).
 4. Al llegar a **Autenticación** van a aparecer dos pop-ups: uno para elegir la cuenta de Google, y otro para autorizar el acceso a Drive/Sheets. Esa cuenta necesita tener acceso de lectura a la planilla; si no, la notebook va a fallar más adelante, al bajar las hojas. Si el login se completa bien no vas a ver ningún mensaje en la consola; si algo falla, sí vas a ver un error explicando qué pasó.
 5. El resto de las celdas corren solas: descargan las hojas, las normalizan, y generan las estadísticas.
@@ -89,6 +89,7 @@ La notebook **tiene que correrse en Google Colab**: no es solo la opción recome
 ## Si algo falla
 
 - **No se puede abrir la planilla / error al autenticarse**: revisá que la URL en **Planilla** sea correcta y completa, y que la cuenta de Google con la que iniciaste sesión tenga acceso de lectura a esa planilla.
+- **"La URL de Planilla es de 'Publicar en la web'"**: pegaste la URL de `Archivo > Compartir > Publicar en la web` (la que tiene `/d/e/2PACX-...`), que apunta a una copia publicada y no a la planilla. Pegá la URL normal: `Compartir > Copiar vínculo`, o la de la barra de direcciones.
 - **Falta el gráfico de un TP entero**: si ese TP no existe en la planilla de este cuatrimestre, la notebook lo salta y avisa, sin romper el resto — no hace falta hacer nada.
 - **Aparece un mensaje de advertencia (amarillo)**: suele indicar un dato puntual inesperado en la planilla (una hoja vacía, un valor que no se pudo interpretar); la notebook sigue corriendo igual, pero puede valer la pena revisar ese dato en la planilla original.
 - **Aparece un mensaje de error (rojo)**: algo impidió seguir (por ejemplo, no se pudo leer ninguna hoja); el mensaje explica qué pasó.
